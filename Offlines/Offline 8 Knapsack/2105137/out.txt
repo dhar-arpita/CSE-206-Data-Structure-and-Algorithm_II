@@ -1,0 +1,60 @@
+Original Instance: 
+Answer: 12701
+Used Weight: 659
+Indices : 41 37 34 29 24 17 13 12 1 
+
+Rounded Instance with Eps : 0.5
+Theta : 8.404761904761905
+Answer of reduced instance : 1514
+Answer of reduced instance multiplied by theta: 12724.80952380952
+Used weight : 649
+Indices : 41 39 27 24 19 12 11 10 4 
+Answer of Original instance(Rounded Up): 12680
+Used Weight: 649
+Ratio: 1.00353387411747
+
+Rounded Instance with Eps : 0.2
+Theta : 3.361904761904762
+Answer of reduced instance : 3782
+Answer of reduced instance multiplied by theta: 12714.72380952381
+Used weight : 654
+Indices : 41 37 34 30 28 24 21 12 10 
+Answer of Original instance(Rounded Up): 12694
+Used Weight: 654
+Ratio: 1.001632567317143
+
+Rounded Instance with Eps : 0.1
+Theta : 1.680952380952381
+Answer of reduced instance : 7562
+Answer of reduced instance multiplied by theta: 12711.3619047619
+Used weight : 659
+Indices : 41 37 34 29 24 17 13 12 1 
+Answer of Original instance(Rounded Up): 12701
+Used Weight: 659
+Ratio: 1.000815833773869
+
+Rounded Instance with Eps : 0.05
+Theta : 0.8404761904761905
+Answer of reduced instance : 15115
+Answer of reduced instance multiplied by theta: 12703.79761904762
+Used weight : 659
+Indices : 41 37 34 29 24 17 13 12 1 
+Answer of Original instance(Rounded Up): 12701
+Used Weight: 659
+Ratio: 1.000220267620472
+
+Original Instance: 
+Answer: 683
+Used Weight: 715
+Indices : 24 8 5 
+
+Rounded Instance with Eps : 0.05
+Theta : 0.8404761904761905
+Answer of reduced instance : 815
+Answer of reduced instance multiplied by theta: 684.9880952380953
+Used weight : 715
+Indices : 24 8 5 
+Answer of Original instance(Rounded Up): 683
+Used Weight: 715
+Ratio: 1.002910827581399
+
